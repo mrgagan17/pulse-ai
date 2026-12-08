@@ -1,4 +1,4 @@
-# ⚡ PulseAI — Live AI News, Learning & Career Portal
+# ⚡ PulseAI — Live AI News, Learning & Career Portal [Live Link: https://pulse-ai-17.streamlit.app/ ]
 
 **PulseAI** is a full-stack **Agentic AI + Generative AI** web application built with **Python**, **Streamlit**, **Google Gemini**, and **Live Web/News Search (DDGS)**. 
 
